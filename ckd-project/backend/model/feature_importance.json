@@ -1,0 +1,98 @@
+[
+  {
+    "feature": "pcv",
+    "importance": 0.2931351661682129
+  },
+  {
+    "feature": "hemo",
+    "importance": 0.15680675208568573
+  },
+  {
+    "feature": "sg",
+    "importance": 0.13205455243587494
+  },
+  {
+    "feature": "rc",
+    "importance": 0.12253007292747498
+  },
+  {
+    "feature": "htn",
+    "importance": 0.0662386491894722
+  },
+  {
+    "feature": "dm",
+    "importance": 0.05077235773205757
+  },
+  {
+    "feature": "al",
+    "importance": 0.050148457288742065
+  },
+  {
+    "feature": "rbc",
+    "importance": 0.029642866924405098
+  },
+  {
+    "feature": "sc",
+    "importance": 0.025702718645334244
+  },
+  {
+    "feature": "pot",
+    "importance": 0.022098105400800705
+  },
+  {
+    "feature": "bgr",
+    "importance": 0.01611892320215702
+  },
+  {
+    "feature": "sod",
+    "importance": 0.013447938486933708
+  },
+  {
+    "feature": "pc",
+    "importance": 0.007100473623722792
+  },
+  {
+    "feature": "wc",
+    "importance": 0.006224337033927441
+  },
+  {
+    "feature": "age",
+    "importance": 0.005677716340869665
+  },
+  {
+    "feature": "bu",
+    "importance": 0.002300952561199665
+  },
+  {
+    "feature": "bp",
+    "importance": 0.0
+  },
+  {
+    "feature": "cad",
+    "importance": 0.0
+  },
+  {
+    "feature": "appet",
+    "importance": 0.0
+  },
+  {
+    "feature": "pe",
+    "importance": 0.0
+  },
+  {
+    "feature": "ane",
+    "importance": 0.0
+  },
+  {
+    "feature": "su",
+    "importance": 0.0
+  },
+  {
+    "feature": "pcc",
+    "importance": 0.0
+  },
+  {
+    "feature": "ba",
+    "importance": 0.0
+  }
+]

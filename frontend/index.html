@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CKD Risk Prediction | XGBoost</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <span class="tag">ITA0708 · MACHINE LEARNING</span>
+    <h1>XGBoost-Based Chronic Kidney Disease<br>Risk Prediction &amp; Early Screening</h1>
+    <p>Enter routine clinical and lab values to estimate CKD risk. Leave unknown fields blank.</p>
+  </header>
+
+  <main>
+    <section class="panel" id="predict">
+      <div class="panel-head">
+        <h2>Patient screening</h2>
+        <div class="btns">
+          <button type="button" class="ghost" id="sampleCkd">Load CKD sample</button>
+          <button type="button" class="ghost" id="sampleHealthy">Load healthy sample</button>
+        </div>
+      </div>
+      <form id="form" novalidate>
+        <div id="fields"></div>
+        <button type="submit" class="primary" id="submitBtn">Predict risk</button>
+      </form>
+      <div id="error" class="error" hidden></div>
+      <div id="result" class="result" hidden>
+        <div class="gauge"><div id="gaugeFill"></div></div>
+        <h3 id="resLevel"></h3>
+        <p id="resText"></p>
+        <h4>Top factors for this patient</h4>
+        <ul id="factors"></ul>
+        <p class="note">This is a screening aid for a student project, not a medical diagnosis. Please consult a doctor.</p>
+      </div>
+    </section>
+
+    <section class="panel" id="performance">
+      <h2>Model performance</h2>
+      <p class="muted" id="perfNote">Loading…</p>
+      <div class="scroll"><table id="perfTable"></table></div>
+      <h3>Most important features</h3>
+      <div id="importance"></div>
+    </section>
+  </main>
+
+  <footer>ITA0708 Machine Learning · Dr. Samuel Rajesh Babu · Bavani Sri M, Monisha K, Mohanapriya R</footer>
+  <script src="script.js"></script>
+</body>
+</html>
